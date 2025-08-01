@@ -1,0 +1,123 @@
+[
+    {
+      "id": 101,
+      "brand": "Volkswagen",
+      "model": "Vento",
+      "variant": "Petrol AT",
+      "transmission": "Automatic",
+      "fuel": "Petrol",
+      "seats": 5,
+      "price_per_day": 2039,
+      "deal": "Monsoon Deal",
+      "image": "https://www.evmwheels.com/uploads/inventory/datsun_Redi_go.png"
+    },
+    {
+      "id": 102,
+      "brand": "Hyundai",
+      "model": "Creta",
+      "variant": "Diesel AT",
+      "transmission": "Automatic",
+      "fuel": "Diesel",
+      "seats": 5,
+      "price_per_day": 2499,
+      "deal": "Weekend Saver",
+      "image": "https://www.evmwheels.com/uploads/inventory/1728649521.png"
+    },
+    {
+      "id": 103,
+      "brand": "Honda",
+      "model": "City",
+      "variant": "Petrol CVT",
+      "transmission": "Automatic",
+      "fuel": "Petrol",
+      "seats": 5,
+      "price_per_day": 2299,
+      "deal": "Monsoon Deal",
+      "image": "https://www.evmwheels.com/uploads/inventory/datsun_go.png"
+    },
+    {
+      "id": 104,
+      "brand": "Tata",
+      "model": "Nexon EV",
+      "variant": "Electric Auto",
+      "transmission": "Automatic",
+      "fuel": "Electric",
+      "seats": 5,
+      "price_per_day": 1899,
+      "deal": "Eco Drive",
+      "image": "https://www.evmwheels.com/uploads/inventory/1721040976.png"
+    },
+    {
+      "id": 105,
+      "brand": "Kia",
+      "model": "Seltos",
+      "variant": "Petrol DCT",
+      "transmission": "Automatic",
+      "fuel": "Petrol",
+      "seats": 5,
+      "price_per_day": 2599,
+      "deal": "Limited Offer",
+      "image": "https://www.evmwheels.com/uploads/inventory/RAPID-P-MT.png"
+    },
+    {
+      "id": 106,
+      "brand": "Skoda",
+      "model": "Slavia",
+      "variant": "1.0 TSI AT",
+      "transmission": "Automatic",
+      "fuel": "Petrol",
+      "seats": 5,
+      "price_per_day": 2399,
+      "deal": "Rainy Day Deal",
+      "image": "https://www.evmwheels.com/uploads/inventory/1714374413.png"
+    },
+    {
+      "id": 107,
+      "brand": "MG",
+      "model": "ZS EV",
+      "variant": "Electric Auto",
+      "transmission": "Manual",
+      "fuel": "Electric",
+      "seats": 5,
+      "price_per_day": 2699,
+      "deal": "Go Green Offer",
+      "image": "https://www.evmwheels.com/uploads/inventory/1714385007.png"
+    },
+    {
+      "id": 108,
+      "brand": "Toyota",
+      "model": "Yaris",
+      "variant": "Petrol CVT",
+      "transmission": "Manual",
+      "fuel": "Petrol",
+      "seats": 5,
+      "price_per_day": 2150,
+      "deal": "Special Rate",
+      "image": "https://www.evmwheels.com/uploads/inventory/1714374413.png"
+    },
+    {
+      "id": 109,
+      "brand": "Maruti",
+      "model": "Baleno",
+      "variant": "Petrol AMT",
+      "transmission": "Automatic",
+      "fuel": "Petrol",
+      "seats": 5,
+      "price_per_day": 1799,
+      "deal": "Budget Saver",
+      "image": "https://www.evmwheels.com/uploads/inventory/RAPID-P-MT.png"
+    },
+    {
+      "id": 110,
+      "brand": "Mahindra",
+      "model": "XUV700",
+      "variant": "AX5 AT",
+      "transmission": "Manual",
+      "fuel": "Diesel",
+      "seats": 7,
+      "price_per_day": 2899,
+      "deal": "Family Deal",
+      "image": "https://www.evmwheels.com/uploads/inventory/TAIGUN-P-MT.png"
+    }
+  ]
+  
